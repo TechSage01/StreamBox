@@ -1,0 +1,5 @@
+- [x] Update App.js to set up React Router with routes for /login and /signup
+- [x] Update header.jsx to use Link from react-router-dom for navigation
+- [x] Update signup.jsx to add username and confirm password fields with validation
+- [x] Create firebase.js config file
+- [x] Test the navigation and form functionality (app running, error fixed)
